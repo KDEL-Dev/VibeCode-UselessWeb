@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squid Path — Survival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="brand"><div class="mask">◯</div><div class="mask triangle">△</div><div class="mask">▢</div></div>
+    <h1>Squid Path — Survival</h1>
+    <div id="board" role="grid" aria-label="3 by 6 game board"></div>
+
+    <div id="message">Click adjacent squares (up, down, right) to find the hidden path. Start cell is highlighted blue. Reach the rightmost column to win.</div>
+    <div class="controls">
+        <button id="reset">Reset</button>
+        <button id="shuffle">Random Start Row</button>
+        <button id="hint">Hint</button>
+    </div>
+    <div style="text-align:center; margin-top:8px">Moves: <span id="movesCount">0</span></div>
+    <div style="text-align:center; margin-top:6px">Hints left: <span id="hintCount">1</span></div>
+    <div class="meta">Squid Game themed: survive by following the hidden path. Allowed moves: up, down, right. Clicking wrong = eliminated.</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
